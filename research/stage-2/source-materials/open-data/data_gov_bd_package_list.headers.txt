@@ -1,0 +1,19 @@
+HTTP/1.1 200 Connection established
+
+HTTP/2 200 
+date: Thu, 24 Dec 2026 19:36:34 GMT
+content-type: application/json
+server: cloudflare
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+expires: Sun, 19 Nov 1978 05:00:00 GMT
+cache-control: no-cache, must-revalidate
+x-content-type-options: nosniff
+x-content-type-options: nosniff
+content-language: en
+x-frame-options: SAMEORIGIN
+referrer-policy: strict-origin-when-cross-origin
+cf-cache-status: DYNAMIC
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=s1ssztG1Dt6jZh4ddLdle3dXLP3YPJ%2BNUMwk4LlcAVwuEV9cSKQbnir7N8EEXaI09xn9ft%2B15SiMgylQnw%2F59DSww50pSgNwcRbpp0ar3tyqWklUziaqvj0sYuJ4pqliPF2ivH7pDIqqTRg3TCA%3D"}]}
+cf-ray: a6f20e390ba28451-TPE
+alt-svc: h3=":443"; ma=86400
+

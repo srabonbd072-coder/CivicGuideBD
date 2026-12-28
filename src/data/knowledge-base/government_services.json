@@ -1,0 +1,360 @@
+[
+  {
+    "id": "birth-reg-correction",
+    "name_bn": "জন্ম নিবন্ধন তথ্য সংশোধন",
+    "name_en": "Birth Registration Information Correction",
+    "short_title_bn": "জন্ম নিবন্ধন",
+    "short_title_en": "Birth Registration",
+    "category": "birth_civil",
+    "description_bn": "অনলাইন ১৭ ডিজিটের জন্ম নিবন্ধন সনদে নাম, জন্ম তারিখ, পিতা-মাতার নাম বা ঠিকানা সংশোধনের অফিসিয়াল প্রক্রিয়া ও প্রয়োজনীয় কাগজপত্র।",
+    "description_en": "Official process and required documents to correct name, date of birth, parent details, or address in a 17-digit online birth registration record.",
+    "keywords": [
+      "জন্ম নিবন্ধন",
+      "নাম সংশোধন",
+      "জন্ম সনদ",
+      "বয়স সংশোধন",
+      "bdris",
+      "birth registration",
+      "birth certificate",
+      "name correction",
+      "সংশোধন"
+    ],
+    "application_method": "hybrid",
+    "office_id": "office-bdris",
+    "official_url": "https://bdris.gov.bd/br/correction",
+    "source_ids": [
+      "src-bdris",
+      "src-bdris-correction"
+    ],
+    "required_document_ids": [
+      "doc-br-17digit",
+      "doc-nid-copy",
+      "doc-edu-cert",
+      "doc-parent-br-nid",
+      "doc-affidavit"
+    ],
+    "eligibility_summary_bn": [
+      "নিবন্ধনটি ১৭ ডিজিটের অনলাইন BDRIS সিস্টেমে সংরক্ষিত থাকতে হবে।",
+      "নিজের (প্রাপ্তবয়স্ক) বা সন্তানের (অভিভাবক হিসেবে) বৈধ সংশোধন কারণ থাকতে হবে।",
+      "দাবিকৃত তথ্যের সপক্ষে সরকারি নির্ভরযোগ্য প্রমাণপত্র সংযুক্ত করতে হবে।"
+    ],
+    "eligibility_summary_en": [
+      "The record must exist in the 17-digit online BDRIS system.",
+      "Valid correction reason submitted by the adult holder or legal parent/guardian.",
+      "Credible official documentary proof supporting the requested change is required."
+    ],
+    "fees": {
+      "status": "pending",
+      "summary_bn": "যাচাই সাপেক্ষ: সংশোধনের ধরন (নাম/জন্ম তারিখ/ঠিকানা) ও নিবন্ধকের কার্যালয় (দেশ/বিদেশ) অনুযায়ী নির্ধারিত সরকারি ফি ভিন্ন হয়। আবেদনকালে BDRIS পোর্টাল বা সংশ্লিষ্ট অফিস থেকে সর্বশেষ ফি নিশ্চিত করুন।",
+      "summary_en": "Pending verification: Official fees vary by correction type and issuing office (domestic vs embassy). Confirm the exact latest fee directly on BDRIS or at the registrar office.",
+      "source_id": "src-bdris-correction"
+    },
+    "processing_time": {
+      "status": "pending",
+      "summary_bn": "যাচাই সাপেক্ষ: ইউনিয়ন পরিষদ, পৌরসভা, সিটি কর্পোরেশন ও যাচাই স্তরের (উপজেলা/জেলা) ওপর সময়সীমা নির্ভর করে।",
+      "summary_en": "Pending verification: Processing duration depends on local registrar office and approval hierarchy."
+    },
+    "last_verified": "2026-12-01",
+    "verification_status": "verified",
+    "related_service_ids": [
+      "nid-correction",
+      "new-passport"
+    ],
+    "popular": true,
+    "updated_at": "2026-12-01"
+  },
+  {
+    "id": "nid-correction",
+    "name_bn": "জাতীয় পরিচয়পত্র (NID) তথ্য সংশোধন",
+    "name_en": "National ID (NID) Information Correction",
+    "short_title_bn": "NID সংশোধন",
+    "short_title_en": "NID Correction",
+    "category": "identity",
+    "description_bn": "বাংলাদেশ নির্বাচন কমিশনের অনলাইন পোর্টালের মাধ্যমে NID কার্ডের নাম, পিতা-মাতার নাম, জন্ম তারিখ বা ঠিকানা সংশোধনের নির্দেশিকা।",
+    "description_en": "Official guide to correcting name, parent names, date of birth, or address on Bangladesh National ID cards through the Election Commission portal.",
+    "keywords": [
+      "nid",
+      "জাতীয় পরিচয়পত্র",
+      "ভোটার আইডি",
+      "আইডি কার্ড সংশোধন",
+      "এনআইডি",
+      "name correction",
+      "national id",
+      "nidw"
+    ],
+    "application_method": "online",
+    "office_id": "office-nidw",
+    "official_url": "https://services.nidw.gov.bd/nid-pub/",
+    "source_ids": [
+      "src-nidw"
+    ],
+    "required_document_ids": [
+      "doc-nid-copy",
+      "doc-edu-cert",
+      "doc-br-17digit",
+      "doc-passport-valid",
+      "doc-affidavit"
+    ],
+    "eligibility_summary_bn": [
+      "আবেদনকারীকে বৈধ জাতীয় পরিচয়পত্র নম্বরধারী বাংলাদেশি নাগরিক হতে হবে।",
+      "অনলাইন পোর্টালে প্রদর্শিত সংশোধনের ধরন অনুযায়ী প্রয়োজনীয় প্রমাণপত্র সংযুক্ত থাকতে হবে।"
+    ],
+    "eligibility_summary_en": [
+      "Applicant must be a valid Bangladesh NID holder.",
+      "Relevant official supporting proof matching the correction category must be uploaded."
+    ],
+    "fees": {
+      "status": "pending",
+      "summary_bn": "যাচাই সাপেক্ষ: সংশোধনের ধরন ও আবেদনের পর্যায় অনুযায়ী নির্বাচন কমিশনের নির্ধারিত ফি services.nidw.gov.bd পোর্টালে প্রদর্শিত হয়।",
+      "summary_en": "Pending verification: Exact fee depends on correction category and is shown during online submission at services.nidw.gov.bd.",
+      "source_id": "src-nidw"
+    },
+    "processing_time": {
+      "status": "pending",
+      "summary_bn": "যাচাই সাপেক্ষ: তথ্যের ধরন ও যাচাই কমিটির ক্যাটাগরি অনুযায়ী সময় ভিন্ন হতে পারে।",
+      "summary_en": "Pending verification: Duration depends on the correction tier assigned by the Election Commission."
+    },
+    "last_verified": "2026-12-01",
+    "verification_status": "verified",
+    "related_service_ids": [
+      "birth-reg-correction",
+      "new-passport"
+    ],
+    "popular": true,
+    "updated_at": "2026-12-01"
+  },
+  {
+    "id": "new-passport",
+    "name_bn": "নতুন ই-পাসপোর্ট আবেদন",
+    "name_en": "New e-Passport Application",
+    "short_title_bn": "পাসপোর্ট আবেদন",
+    "short_title_en": "e-Passport Application",
+    "category": "passport_immigration",
+    "description_bn": "বাংলাদেশ ইমিগ্রেশন ও পাসপোর্ট অধিদপ্তরের অধীনে নতুন ই-পাসপোর্টের জন্য অনলাইন আবেদন, প্রয়োজনীয় কাগজপত্র ও বায়োমেট্রিক ধাপ।",
+    "description_en": "Official e-Passport application steps, required identity documents, and biometric enrollment guide via Department of Immigration & Passports.",
+    "keywords": [
+      "পাসপোর্ট",
+      "ই-পাসপোর্ট",
+      "নতুন পাসপোর্ট",
+      "passport",
+      "epassport",
+      "dip",
+      "আবেদন"
+    ],
+    "application_method": "hybrid",
+    "office_id": "office-dip",
+    "official_url": "https://www.epassport.gov.bd/",
+    "source_ids": [
+      "src-epassport"
+    ],
+    "required_document_ids": [
+      "doc-nid-copy",
+      "doc-birth-cert-minor",
+      "doc-epassport-summary",
+      "doc-challan",
+      "doc-parent-br-nid"
+    ],
+    "eligibility_summary_bn": [
+      "আবেদনকারীকে বাংলাদেশের বৈধ নাগরিক হতে হবে।",
+      "১৮ বছর বা তদূর্ধ্ব নাগরিকদের ক্ষেত্রে NID এবং ১৮ বছরের নিচে অনলাইন জন্ম নিবন্ধন সনদ প্রয়োজন।"
+    ],
+    "eligibility_summary_en": [
+      "Applicant must be a citizen of Bangladesh.",
+      "NID is required for adult applicants (18+); online birth registration certificate applies for minors (<18)."
+    ],
+    "fees": {
+      "status": "pending",
+      "summary_bn": "যাচাই সাপেক্ষ: পৃষ্ঠা সংখ্যা (৪৮ বা ৬৪), মেয়াদ (৫ বা ১০ বছর) ও ডেলিভারি ধরন (Regular / Express / Super Express) অনুযায়ী সরকারি ফি নির্ধারিত হয়। সর্বশেষ তালিকা epassport.gov.bd পোর্টালে দেখুন।",
+      "summary_en": "Pending verification: Fees vary by booklet pages (48/64), validity (5/10 years), and delivery speed. Check official schedule on epassport.gov.bd.",
+      "source_id": "src-epassport"
+    },
+    "processing_time": {
+      "status": "pending",
+      "summary_bn": "যাচাই সাপেক্ষ: ডেলিভারির ধরন ও পুলিশ ভেরিফিকেশন প্রক্রিয়ার ওপর প্রকৃত সময় নির্ভর করে।",
+      "summary_en": "Pending verification: Actual delivery time depends on selected service tier and verification completion."
+    },
+    "last_verified": "2026-12-01",
+    "verification_status": "verified",
+    "related_service_ids": [
+      "police-clearance",
+      "nid-correction",
+      "birth-reg-correction"
+    ],
+    "popular": true,
+    "updated_at": "2026-12-01"
+  },
+  {
+    "id": "police-clearance",
+    "name_bn": "পুলিশ ক্লিয়ারেন্স সার্টিফিকেট",
+    "name_en": "Police Clearance Certificate (PCC)",
+    "short_title_bn": "পুলিশ ক্লিয়ারেন্স",
+    "short_title_en": "Police Clearance",
+    "category": "police_security",
+    "description_bn": "বিদেশ গমন বা প্রবাসে চাকরির প্রয়োজনে বাংলাদেশ পুলিশের অনলাইন পোর্টাল থেকে পুলিশ ক্লিয়ারেন্স সনদ প্রাপ্তির নিয়ম ও শর্তাবলি।",
+    "description_en": "Online process, eligibility prerequisites, and verification rules to obtain a Police Clearance Certificate from Bangladesh Police.",
+    "keywords": [
+      "পুলিশ ক্লিয়ারেন্স",
+      "পুলিশ সার্টিফিকেট",
+      "police clearance",
+      "pcc",
+      "ভিসা পুলিশ ভেরিফিকেশন"
+    ],
+    "application_method": "hybrid",
+    "office_id": "office-police",
+    "official_url": "https://pcc.police.gov.bd/",
+    "source_ids": [
+      "src-pcc"
+    ],
+    "required_document_ids": [
+      "doc-passport-valid",
+      "doc-nid-copy",
+      "doc-challan"
+    ],
+    "eligibility_summary_bn": [
+      "আবেদনকারীর বৈধ বাংলাদেশি পাসপোর্ট থাকতে হবে (পর্যাপ্ত মেয়াদসহ)।",
+      "পাসপোর্টে উল্লিখিত বর্তমান বা স্থায়ী ঠিকানার আওতাধীন থানায় আবেদন করতে হবে।"
+    ],
+    "eligibility_summary_en": [
+      "Applicant must hold a valid Bangladeshi passport with adequate remaining validity.",
+      "Application must be directed to the police station matching the passport address."
+    ],
+    "fees": {
+      "status": "pending",
+      "summary_bn": "যাচাই সাপেক্ষ: বাংলাদেশ পুলিশের ট্রেজারি চালান/অনলাইন পেমেন্ট কোড অনুযায়ী নির্ধারিত ফি pcc.police.gov.bd পোর্টালে উল্লেখ থাকে।",
+      "summary_en": "Pending verification: Confirm the exact treasury challan amount directly on pcc.police.gov.bd before payment.",
+      "source_id": "src-pcc"
+    },
+    "processing_time": {
+      "status": "pending",
+      "summary_bn": "যাচাই সাপেক্ষ: সংশ্লিষ্ট থানার তদন্ত ও অনুমোদনের সময়ের ওপর নির্ভরশীল।",
+      "summary_en": "Pending verification: Subject to local police station verification schedule."
+    },
+    "last_verified": "2026-12-01",
+    "verification_status": "verified",
+    "related_service_ids": [
+      "new-passport"
+    ],
+    "popular": true,
+    "updated_at": "2026-12-01"
+  },
+  {
+    "id": "trade-license",
+    "name_bn": "ট্রেড লাইসেন্স আবেদন ও নবায়ন",
+    "name_en": "Trade License Application & Renewal",
+    "short_title_bn": "ট্রেড লাইসেন্স",
+    "short_title_en": "Trade License",
+    "category": "business",
+    "description_bn": "বাংলাদেশে বৈধভাবে ব্যবসা পরিচালনার জন্য সিটি কর্পোরেশন, পৌরসভা বা ইউনিয়ন পরিষদ থেকে ট্রেড লাইসেন্স গ্রহণের সাধারণ নির্দেশিকা।",
+    "description_en": "General guidance for applying for or renewing a Trade License from local City Corporations, Pourashavas, or Union Parishads.",
+    "keywords": [
+      "ট্রেড লাইসেন্স",
+      "ব্যবসা লাইসেন্স",
+      "trade license",
+      "business license",
+      "দোকান লাইসেন্স"
+    ],
+    "application_method": "hybrid",
+    "office_id": "office-local-gov",
+    "official_url": "https://bangladesh.gov.bd/",
+    "source_ids": [
+      "src-bd-portal"
+    ],
+    "required_document_ids": [
+      "doc-nid-copy",
+      "doc-trade-rental",
+      "doc-photo",
+      "doc-utility-or-holding"
+    ],
+    "eligibility_summary_bn": [
+      "ব্যবসা প্রতিষ্ঠানের বৈধ ঠিকানা ও ভাড়ার চুক্তিপত্র বা মালিকানার দলিল থাকতে হবে।",
+      "ব্যবসার ধরন অনুযায়ী সংশ্লিষ্ট স্থানীয় সরকার কর্তৃপক্ষের নিয়ম অনুসরণ করতে হবে।"
+    ],
+    "eligibility_summary_en": [
+      "Must possess a valid business location with lease agreement or ownership proof.",
+      "Must comply with the specific local government authority governing the business area."
+    ],
+    "fees": {
+      "status": "unknown",
+      "summary_bn": "যাচাই করা যায়নি: সিটি কর্পোরেশন, পৌরসভা ও ইউনিয়ন পরিষদ এবং ব্যবসার ধরনভেদে লাইসেন্স ফি ভিন্ন হয়। সংশ্লিষ্ট অফিস থেকে সরাসরি ফি তালিকা যাচাই করুন।",
+      "summary_en": "Unverified / varies locally: Trade license fees depend heavily on municipality/city corporation and business category."
+    },
+    "processing_time": {
+      "status": "unknown",
+      "summary_bn": "যাচাই করা যায়নি: স্থানীয় সরকার কার্যালয়ের কার্যক্রম ও পরিদর্শন সাপেক্ষে সময় ভিন্ন হয়।",
+      "summary_en": "Unverified: Processing timeline varies by local government office and inspection steps."
+    },
+    "last_verified": "2026-11-15",
+    "verification_status": "pending",
+    "verification_note_bn": "স্থানীয় সরকার প্রতিষ্ঠানভেদে ফরম, অনলাইন পোর্টাল ও ফি ভিন্ন হওয়ায় এই এন্ট্রিটি যাচাই প্রক্রিয়াধীন রয়েছে।",
+    "verification_note_en": "Local authority rules, portals, and fees vary by municipality; this record is marked pending verification.",
+    "related_service_ids": [
+      "nid-correction"
+    ],
+    "popular": true,
+    "updated_at": "2026-11-15"
+  },
+  {
+    "id": "land-mutation",
+    "name_bn": "ই-নামজারি (ভূমি সেবা)",
+    "name_en": "Land e-Mutation Service",
+    "short_title_bn": "ভূমি সেবা",
+    "short_title_en": "Land Services",
+    "category": "land",
+    "description_bn": "ক্রয়, দান বা উত্তরাধিকার সূত্রে প্রাপ্ত জমির মালিকানা হালনাগাদের জন্য ভূমি মন্ত্রণালয়ের অনলাইন ই-নামজারি (mutation.land.gov.bd) সেবা।",
+    "description_en": "Online land ownership mutation (e-Mutation) workflow administered by the Ministry of Land via mutation.land.gov.bd.",
+    "keywords": [
+      "নামজারি",
+      "ই-নামজারি",
+      "ভূমি সেবা",
+      "জমির নামজারি",
+      "জমির মালিকানা পরিবর্তন",
+      "জমির রেকর্ড সংশোধন",
+      "জমি হালনাগাদ",
+      "খতিয়ান",
+      "land mutation",
+      "land record update",
+      "land ownership correction",
+      "mutate land",
+      "mutation",
+      "e-mutation"
+    ],
+    "application_method": "online",
+    "office_id": "office-ac-land",
+    "official_url": "https://mutation.land.gov.bd/",
+    "source_ids": [
+      "src-land-mutation"
+    ],
+    "required_document_ids": [
+      "doc-nid-copy",
+      "doc-land-deed",
+      "doc-warisan",
+      "doc-photo"
+    ],
+    "eligibility_summary_bn": [
+      "আবেদনকারীর কাছে জমির বৈধ মালিকানার দলিল ও পূর্ববর্তী খতিয়ানের ধারাবাহিকতা থাকতে হবে।",
+      "জমিটি সংশ্লিষ্ট এসি ল্যান্ড অফিসের অধিক্ষেত্রে হতে হবে।"
+    ],
+    "eligibility_summary_en": [
+      "Valid ownership deed and prior khatian chain of title are required.",
+      "Property must fall within the concerned AC Land office jurisdiction."
+    ],
+    "fees": {
+      "status": "pending",
+      "summary_bn": "যাচাই সাপেক্ষ: আবেদন ফি ও ডিসিআর (DCR) ফি এর সর্বশেষ সরকারি হার mutation.land.gov.bd পোর্টালে বা ১৬১২২ হেল্পলাইনে যাচাই করুন।",
+      "summary_en": "Pending verification: Verify exact current application and DCR fees directly at mutation.land.gov.bd or Helpline 16122.",
+      "source_id": "src-land-mutation"
+    },
+    "processing_time": {
+      "status": "pending",
+      "summary_bn": "যাচাই সাপেক্ষ: শুনানি ও সরেজমিন প্রতিবেদন সম্পন্ন হওয়ার ওপর প্রকৃত সময় নির্ভর করে।",
+      "summary_en": "Pending verification: Actual completion depends on hearing and field verification."
+    },
+    "last_verified": "2026-11-20",
+    "verification_status": "verified",
+    "related_service_ids": [
+      "nid-correction"
+    ],
+    "popular": true,
+    "updated_at": "2026-11-20"
+  }
+]

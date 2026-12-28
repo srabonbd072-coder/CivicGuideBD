@@ -1,0 +1,21 @@
+HTTP/1.1 200 Connection established
+
+HTTP/2 200 
+date: Thu, 24 Dec 2026 19:37:54 GMT
+content-type: application/pdf
+content-length: 1944349
+server: cloudflare
+last-modified: Sun, 23 Aug 2026 11:08:01 GMT
+etag: "6a8ad491-1dab1d"
+x-frame-options: SAMEORIGIN
+x-content-type-options: nosniff
+accept-ranges: bytes
+strict-transport-security: max-age=15552000; includeSubDomains; preload
+age: 7
+cache-control: max-age=14400
+cf-cache-status: HIT
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://b.nel.cloudflare.com/report?s=v2%3AdfeXRWZuQjX9zt%2Bb1hjZX%2FaXHwBearsGS6fuZs3%2F0PsshtsoqKmymoD8b1HpcHi0y8ZdXes2Unc%2FHewf0NWpcxp0Cu57dJdTQl0%2BoSGAGXKKVNEZpzh2NVQhVcigqtRVVVvkN%2F6415F6Fy28umcRViltv%2BWnOhUo5oIf"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+cf-ray: a6f210322c0c665f-TPE
+alt-svc: h3=":443"; ma=86400
+

@@ -1,0 +1,52 @@
+[
+  {
+    "id": "office-bdris",
+    "name_bn": "সংশ্লিষ্ট নিবন্ধকের কার্যালয় (ইউনিয়ন পরিষদ / পৌরসভা / সিটি কর্পোরেশন / দূতাবাস)",
+    "name_en": "Concerned Registrar Office (Union Parishad / Pourashava / City Corporation / Mission)",
+    "jurisdiction_bn": "যে কার্যালয় থেকে জন্ম নিবন্ধনটি ইস্যু হয়েছে বা স্থায়ী ঠিকানাভুক্ত স্থানীয় সরকার প্রতিষ্ঠান।",
+    "jurisdiction_en": "The issuing registration office or local government body of jurisdiction.",
+    "website_url": "https://bdris.gov.bd/"
+  },
+  {
+    "id": "office-nidw",
+    "name_bn": "উপজেলা / থানা নির্বাচন অফিস ও জাতীয় পরিচয় নিবন্ধন অনুবিভাগ",
+    "name_en": "Upazila / Thana Election Office & NID Registration Wing",
+    "jurisdiction_bn": "বাংলাদেশের সকল উপজেলা/থানা ও জেলা নির্বাচন অফিস; অনলাইন আবেদন services.nidw.gov.bd।",
+    "jurisdiction_en": "All Upazila/Thana & District Election Offices; online via services.nidw.gov.bd.",
+    "website_url": "https://services.nidw.gov.bd/nid-pub/",
+    "helpline": "105"
+  },
+  {
+    "id": "office-dip",
+    "name_bn": "ইমিগ্রেশন ও পাসপোর্ট অধিদপ্তর (আঞ্চলিক পাসপোর্ট অফিস)",
+    "name_en": "Department of Immigration & Passports (Regional Passport Office)",
+    "jurisdiction_bn": "আবেদনকারীর বর্তমান বা স্থায়ী ঠিকানা অনুযায়ী নির্ধারিত আঞ্চলিক পাসপোর্ট অফিস (RPO)।",
+    "jurisdiction_en": "Designated Regional Passport Office (RPO) based on applicant address.",
+    "website_url": "https://www.epassport.gov.bd/"
+  },
+  {
+    "id": "office-police",
+    "name_bn": "বাংলাদেশ পুলিশ (সংশ্লিষ্ট থানা ও পুলিশ সুপারের কার্যালয় / মেট্রোপলিটন পুলিশ)",
+    "name_en": "Bangladesh Police (Concerned Thana & SP Office / DMP Special Branch)",
+    "jurisdiction_bn": "পাসপোর্টে উল্লিখিত স্থায়ী বা বর্তমান ঠিকানার সংশ্লিষ্ট থানা এলাকা।",
+    "jurisdiction_en": "Concerned police station matching the permanent or present address on passport.",
+    "website_url": "https://pcc.police.gov.bd/"
+  },
+  {
+    "id": "office-local-gov",
+    "name_bn": "সংশ্লিষ্ট সিটি কর্পোরেশন / পৌরসভা / ইউনিয়ন পরিষদ",
+    "name_en": "Concerned City Corporation / Pourashava / Union Parishad",
+    "jurisdiction_bn": "ব্যবসা প্রতিষ্ঠানের অবস্থানের ভিত্তিতে সংশ্লিষ্ট স্থানীয় সরকার কর্তৃপক্ষ।",
+    "jurisdiction_en": "Local government authority determined by the business location.",
+    "website_url": "https://bangladesh.gov.bd/"
+  },
+  {
+    "id": "office-ac-land",
+    "name_bn": "উপজেলা / সার্কেল সহকারী কমিশনার (ভূমি) এর কার্যালয় (এসি ল্যান্ড অফিস)",
+    "name_en": "Assistant Commissioner (Land) Office (AC Land)",
+    "jurisdiction_bn": "জমির মৌজা ও উপজেলা অনুযায়ী সংশ্লিষ্ট ভূমি অফিস।",
+    "jurisdiction_en": "Jurisdictional land office according to mouza and upazila.",
+    "website_url": "https://mutation.land.gov.bd/",
+    "helpline": "16122"
+  }
+]

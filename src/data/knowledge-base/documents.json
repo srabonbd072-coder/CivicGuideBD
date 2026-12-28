@@ -1,0 +1,122 @@
+[
+  {
+    "id": "doc-br-17digit",
+    "name_bn": "১৭ ডিজিটের অনলাইন জন্ম নিবন্ধন নম্বর / সনদের কপি",
+    "name_en": "17-digit Online Birth Registration Number / Copy",
+    "description_bn": "সংশোধন আবেদনের জন্য নিবন্ধনটি ১৭ ডিজিটের অনলাইন BDRIS রেকর্ডে থাকতে হবে।",
+    "description_en": "Correction requests require a 17-digit online BDRIS registration record.",
+    "mandatory": true,
+    "notes_bn": "হাতে লেখা পুরোনো সনদ হলে আগে অনলাইনে নিবন্ধন তথ্য সংযুক্ত/পুনঃনিবন্ধন করতে হবে।",
+    "notes_en": "Handwritten records must be digitized/registered online before correction."
+  },
+  {
+    "id": "doc-nid-copy",
+    "name_bn": "জাতীয় পরিচয়পত্রের (NID) সত্যায়িত/স্পষ্ট কপি",
+    "name_en": "Clear Copy of National ID Card (NID)",
+    "description_bn": "আবেদনকারীর (প্রাপ্তবয়স্ক হলে) বা পিতা-মাতার বৈধ জাতীয় পরিচয়পত্র।",
+    "description_en": "Valid NID of the applicant (if adult) or parents.",
+    "mandatory": true
+  },
+  {
+    "id": "doc-edu-cert",
+    "name_bn": "শিক্ষাগত যোগ্যতার সনদ (PSC / JSC / SSC বা সমমান)",
+    "name_en": "Educational Certificate (PSC / JSC / SSC or equivalent)",
+    "description_bn": "নাম, জন্ম তারিখ বা পিতা-মাতার নাম সংশোধনের প্রমাণ হিসেবে সরকারি বোর্ডের সনদ।",
+    "description_en": "Public board certificate used as supporting proof for name, DOB, or parent names.",
+    "mandatory": false,
+    "notes_bn": "প্রযোজ্য ক্ষেত্রে (স্কুল/বোর্ড সনদ থাকলে) সংযুক্ত করুন।",
+    "notes_en": "Attach where applicable as supporting evidence."
+  },
+  {
+    "id": "doc-parent-br-nid",
+    "name_bn": "পিতা ও মাতার জন্ম নিবন্ধন বা NID কপি",
+    "name_en": "Parents Birth Registration or NID Copies",
+    "description_bn": "সন্তানের জন্ম নিবন্ধনে নাম বা পিতা-মাতার তথ্য সংশোধনের জন্য প্রমাণের কপি।",
+    "description_en": "Required when correcting child birth registration or parental details.",
+    "mandatory": true
+  },
+  {
+    "id": "doc-utility-or-holding",
+    "name_bn": "ঠিকানার প্রমাণ (হোল্ডিং ট্যাক্স রশিদ / ইউটিলিটি বিল / নাগরিক সনদ)",
+    "name_en": "Proof of Address (Holding Tax Receipt / Utility Bill / Nationality Certificate)",
+    "description_bn": "স্থায়ী বা বর্তমান ঠিকানা প্রমাণের সহায়ক কাগজপত্র।",
+    "description_en": "Supporting proof of permanent or present residential address.",
+    "mandatory": false
+  },
+  {
+    "id": "doc-affidavit",
+    "name_bn": "হলফনামা (প্রয়োজনে / প্রথম শ্রেণির ম্যাজিস্ট্রেট বা নোটারি)",
+    "name_en": "Affidavit (where required by the authority)",
+    "description_bn": "গুরুত্বপূর্ণ নাম পরিবর্তন বা বয়স/তথ্য সংশোধনের ক্ষেত্রে কর্তৃপক্ষ চাহিদা অনুযায়ী চাইতে পারে।",
+    "description_en": "May be requested by the concerned authority for major name or data changes.",
+    "mandatory": false,
+    "notes_bn": "আবশ্যকতা আবেদনের ধরন ও অফিসভেদে ভিন্ন হতে পারে — যাচাই সাপেক্ষ।",
+    "notes_en": "Requirement varies by correction type and office — subject to verification."
+  },
+  {
+    "id": "doc-passport-valid",
+    "name_bn": "বৈধ পাসপোর্টের কপি (তথ্যপৃষ্ঠা ও মেয়াদ)",
+    "name_en": "Valid Passport Copy (Bio-data & Validity Pages)",
+    "description_bn": "পুলিশ ক্লিয়ারেন্স বা NID/জন্ম নিবন্ধন সংশোধনের সহায়ক দলিল হিসেবে ব্যবহৃত।",
+    "description_en": "Used for Police Clearance or as supporting proof in correction requests.",
+    "mandatory": true
+  },
+  {
+    "id": "doc-epassport-summary",
+    "name_bn": "অনলাইন ই-পাসপোর্ট আবেদন সারাংশ ও অ্যাপয়েন্টমেন্ট স্লিপ",
+    "name_en": "Online e-Passport Application Summary & Appointment Slip",
+    "description_bn": "epassport.gov.bd পোর্টালে আবেদন পূরণের পর প্রাপ্ত প্রিন্টেড কপি।",
+    "description_en": "Printed summary generated after submitting online at epassport.gov.bd.",
+    "mandatory": true
+  },
+  {
+    "id": "doc-challan",
+    "name_bn": "সরকারি ফি পরিশোধের চালান / রশিদ (এ-চালান / অনলাইন পেমেন্ট স্লিপ)",
+    "name_en": "Government Fee Payment Challan / Online Receipt",
+    "description_bn": "নির্ধারিত ব্যাংক বা অনুমোদিত পেমেন্ট মাধ্যম থেকে প্রাপ্ত রশিদ।",
+    "description_en": "Payment slip issued via authorized bank or digital payment gateway.",
+    "mandatory": true
+  },
+  {
+    "id": "doc-birth-cert-minor",
+    "name_bn": "অপ্রাপ্তবয়স্কের অনলাইন জন্ম নিবন্ধন সনদ",
+    "name_en": "Minor Applicant Online Birth Registration Certificate",
+    "description_bn": "১৮ বছরের কম বয়সীদের ই-পাসপোর্ট আবেদনের জন্য অনলাইন জন্ম নিবন্ধন সনদ।",
+    "description_en": "Online birth certificate required for passport applicants under 18.",
+    "mandatory": false,
+    "notes_bn": "১৮ বছরের নিচে আবেদনকারীদের জন্য বাধ্যতামূলক।",
+    "notes_en": "Mandatory for applicants below 18 years of age."
+  },
+  {
+    "id": "doc-trade-rental",
+    "name_bn": "ব্যবসা প্রতিষ্ঠানের ভাড়ার চুক্তিপত্র বা মালিকানার দলিল",
+    "name_en": "Shop/Office Rental Agreement or Ownership Deed",
+    "description_bn": "ব্যবসার ঠিকানা নিশ্চিত করতে ভাড়ার চুক্তিপত্র বা নিজস্ব মালিকানার প্রমাণ।",
+    "description_en": "Proof of business premises via lease deed or ownership document.",
+    "mandatory": true
+  },
+  {
+    "id": "doc-photo",
+    "name_bn": "পাসপোর্ট সাইজের সত্যায়িত রঙিন ছবি",
+    "name_en": "Passport-size Color Photographs",
+    "description_bn": "ট্রেড লাইসেন্স বা অফলাইন ফরমের জন্য সাম্প্রতিক ছবি।",
+    "description_en": "Recent photographs required for local trade license applications.",
+    "mandatory": true
+  },
+  {
+    "id": "doc-land-deed",
+    "name_bn": "জমির দলিল, পূর্ববর্তী খতিয়ান (CS/SA/RS/BS) ও বায়া দলিল",
+    "name_en": "Land Ownership Deed, Previous Khatian & Chain Deeds",
+    "description_bn": "ই-নামজারির ক্ষেত্রে মালিকানা ধারাবাহিকতা প্রমাণের মূল দলিলের স্ক্যান কপি।",
+    "description_en": "Scanned deed and historical khatian records proving chain of title.",
+    "mandatory": true
+  },
+  {
+    "id": "doc-warisan",
+    "name_bn": "ওয়ারিশ সনদ (উত্তরাধিকার সূত্রে নামজারির ক্ষেত্রে)",
+    "name_en": "Succession / Warisan Certificate (for inheritance mutation)",
+    "description_bn": "উত্তরাধিকারী হিসেবে জমির নামজারি আবেদনের জন্য স্থানীয় সরকার প্রদত্ত সনদ।",
+    "description_en": "Issued by local government body when applying through inheritance.",
+    "mandatory": false
+  }
+]

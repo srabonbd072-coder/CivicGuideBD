@@ -1,0 +1,5 @@
+<head>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4030090453053062"
+     crossorigin="anonymous"></script>
+</head>
+{"@context":"https:\/\/project-open-data.cio.gov\/v1.1\/schema\/catalog.jsonld","@id":"https:\/\/data.gov.bd\/data.json","@type":"dcat:Catalog","conformsTo":"https:\/\/project-open-data.cio.gov\/v1.1\/schema","describedBy":"https:\/\/project-open-data.cio.gov\/v1.1\/schema\/catalog.json","dataset":[]}

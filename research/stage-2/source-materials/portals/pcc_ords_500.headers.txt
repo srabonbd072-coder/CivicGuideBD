@@ -1,0 +1,27 @@
+HTTP/1.1 200 Connection established
+
+HTTP/1.1 302 
+Trailer: APEX_APP_ID
+X-Content-Type-Options: nosniff
+X-Xss-Protection: 1; mode=block
+Referrer-Policy: strict-origin-when-cross-origin
+Location: https://pcc.police.gov.bd/ords/r/pcc/pcc/home
+Date: Thu, 24 Dec 2026 19:37:35 GMT
+Transfer-Encoding: chunked
+
+HTTP/1.1 200 
+Trailer: APEX_APP_ID
+X-Content-Type-Options: nosniff
+X-Xss-Protection: 1; mode=block
+Referrer-Policy: strict-origin-when-cross-origin
+Cache-Control: no-store
+Pragma: no-cache
+Expires: Sun, 27 Jul 1997 13:00:00 GMT
+Set-Cookie: ORA_WWV_APP_500=ORA_WWV-dF12b6yJxoMiSJz9AL7bDtRW; path=/ords/; secure; HttpOnly
+X-Frame-Options: DENY
+Content-Type: text/html;charset=utf-8
+Date: Thu, 24 Dec 2026 19:37:35 GMT
+Set-Cookie: TS019a6c46=018dd58cf825a63afa39122d262226854679a2d92d42b15c8ce51e3e75a999844432a354f1b9b46828c7af1f7fb19ee364c845a593; Path=/
+Set-Cookie: TS01fc9c4c=018dd58cf8ff38c5e636dd04916ba19252b6ceaa5b42b15c8ce51e3e75a999844432a354f1f1c5bba95c1b33040aec7b6630356144bc017a5b848ace4fef3d751e93a2be68; path=/ords/
+Transfer-Encoding: chunked
+

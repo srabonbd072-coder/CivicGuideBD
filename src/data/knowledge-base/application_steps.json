@@ -1,0 +1,208 @@
+[
+  {
+    "id": "step-br-1",
+    "service_id": "birth-reg-correction",
+    "step_number": 1,
+    "title_bn": "অনলাইন রেকর্ড যাচাই করুন",
+    "title_en": "Verify Online Record",
+    "description_bn": "bdris.gov.bd পোর্টালে ১৭ ডিজিটের জন্ম নিবন্ধন নম্বর ও জন্ম তারিখ দিয়ে নিবন্ধনটি অনলাইনে আছে কি না নিশ্চিত করুন।",
+    "description_en": "Check if your 17-digit record exists online on bdris.gov.bd using your registration number and date of birth.",
+    "channel": "online",
+    "optional_url": "https://bdris.gov.bd/"
+  },
+  {
+    "id": "step-br-2",
+    "service_id": "birth-reg-correction",
+    "step_number": 2,
+    "title_bn": "সংশোধন আবেদন ফরম পূরণ করুন",
+    "title_en": "Fill Out Correction Form",
+    "description_bn": "bdris.gov.bd/br/correction পোর্টালে প্রবেশ করে যে তথ্য সংশোধন করবেন (যেমন: নাম, জন্ম তারিখ, পিতা-মাতার নাম) এবং সংশোধনের কারণ সঠিকভাবে উল্লেখ করুন।",
+    "description_en": "Go to bdris.gov.bd/br/correction, select the fields to update, and clearly provide the reason for correction.",
+    "channel": "online",
+    "optional_url": "https://bdris.gov.bd/br/correction"
+  },
+  {
+    "id": "step-br-3",
+    "service_id": "birth-reg-correction",
+    "step_number": 3,
+    "title_bn": "সহায়ক প্রমাণপত্র আপলোড করুন",
+    "title_en": "Upload Supporting Documents",
+    "description_bn": "NID, শিক্ষা সনদ (SSC/JSC/PSC), পিতা-মাতার NID বা প্রযোজ্য অন্যান্য সরকারি প্রমাণপত্রের পরিষ্কার স্ক্যান কপি আপলোড করুন।",
+    "description_en": "Upload clear scans of NID, educational certificates, parental IDs, or other applicable official proofs.",
+    "channel": "online"
+  },
+  {
+    "id": "step-br-4",
+    "service_id": "birth-reg-correction",
+    "step_number": 4,
+    "title_bn": "প্রিন্টেড কপি ও ফি সংশ্লিষ্ট অফিসে জমা দিন",
+    "title_en": "Submit Printed Copy & Fee",
+    "description_bn": "অনলাইন আবেদন জমা দেওয়ার পর প্রিন্টেড কপি সংগ্রহ করে নির্ধারিত ফি ও মূল কাগজপত্রসহ সংশ্লিষ্ট নিবন্ধকের কার্যালয়ে (ইউনিয়ন পরিষদ / পৌরসভা / সিটি কর্পোরেশন) যাচাইয়ের জন্য জমা দিন।",
+    "description_en": "Print the submitted application and bring it with original supporting documents and applicable fee to the issuing registrar office.",
+    "channel": "in_person"
+  },
+  {
+    "id": "step-nid-1",
+    "service_id": "nid-correction",
+    "step_number": 1,
+    "title_bn": "NID পোর্টালে অ্যাকাউন্ট তৈরি / লগইন করুন",
+    "title_en": "Register or Sign In on NID Portal",
+    "description_bn": "services.nidw.gov.bd পোর্টালে আপনার NID নম্বর, জন্ম তারিখ ও মুখমণ্ডল যাচাইয়ের মাধ্যমে অ্যাকাউন্টে প্রবেশ করুন।",
+    "description_en": "Access services.nidw.gov.bd using your NID number, date of birth, and face verification.",
+    "channel": "online",
+    "optional_url": "https://services.nidw.gov.bd/nid-pub/"
+  },
+  {
+    "id": "step-nid-2",
+    "service_id": "nid-correction",
+    "step_number": 2,
+    "title_bn": "তথ্য সংশোধনের অপশন নির্বাচন করুন",
+    "title_en": "Select Fields to Correct",
+    "description_bn": "প্রোফাইল থেকে \"এডিট\" অপশনে গিয়ে প্রয়োজনীয় তথ্য সংশোধন করে পরিবর্তনের কারণ উল্লেখ করুন।",
+    "description_en": "Use the Edit option in your profile to update inaccurate fields and state the reason.",
+    "channel": "online"
+  },
+  {
+    "id": "step-nid-3",
+    "service_id": "nid-correction",
+    "step_number": 3,
+    "title_bn": "নির্ধারিত ফি পরিশোধ ও কাগজপত্র আপলোড",
+    "title_en": "Pay Fee & Upload Evidence",
+    "description_bn": "পোর্টালে প্রদর্শিত ফি অনুমোদিত মাধ্যমে পরিশোধ করে প্রমাণপত্রের (শিক্ষা সনদ/জন্ম নিবন্ধন/পাসপোর্ট) স্ক্যান কপি আপলোড করুন।",
+    "description_en": "Pay the fee shown by the portal through authorized channels and upload supporting evidence scans.",
+    "channel": "online"
+  },
+  {
+    "id": "step-nid-4",
+    "service_id": "nid-correction",
+    "step_number": 4,
+    "title_bn": "অনুমোদন ট্র্যাক ও সংশোধিত কার্ড ডাউনলোড",
+    "title_en": "Track Approval & Download Card",
+    "description_bn": "আবেদন অনুমোদিত হলে SMS পাবেন; এরপর পোর্টাল থেকে সংশোধিত অনলাইন কপি ডাউনলোড করুন (প্রয়োজনে উপজেলা নির্বাচন অফিস থেকে যোগাযোগ করুন)।",
+    "description_en": "Once notified via SMS of approval, download the updated copy from the portal.",
+    "channel": "online"
+  },
+  {
+    "id": "step-pass-1",
+    "service_id": "new-passport",
+    "step_number": 1,
+    "title_bn": "অনলাইন রেজিস্ট্রেশন ও ফরম পূরণ",
+    "title_en": "Online Registration & Form Entry",
+    "description_bn": "epassport.gov.bd পোর্টালে অ্যাকাউন্ট খুলে ব্যক্তিগত তথ্য, ঠিকানা, পাসপোর্টের পৃষ্ঠা সংখ্যা ও মেয়াদ নির্বাচন করে আবেদন জমা দিন।",
+    "description_en": "Create an account at epassport.gov.bd, fill in personal details, choose booklet pages and validity, and submit.",
+    "channel": "online",
+    "optional_url": "https://www.epassport.gov.bd/"
+  },
+  {
+    "id": "step-pass-2",
+    "service_id": "new-passport",
+    "step_number": 2,
+    "title_bn": "পাসপোর্ট ফি পরিশোধ",
+    "title_en": "Pay Passport Fee",
+    "description_bn": "পোর্টালে নির্ধারিত ফি অনলাইন পেমেন্ট (এ-চালান / অনুমোদিত গেটওয়ে) বা নির্ধারিত ব্যাংকের মাধ্যমে পরিশোধ করুন।",
+    "description_en": "Pay the official fee listed on the portal via authorized bank or digital payment gateway.",
+    "channel": "hybrid"
+  },
+  {
+    "id": "step-pass-3",
+    "service_id": "new-passport",
+    "step_number": 3,
+    "title_bn": "আঞ্চলিক পাসপোর্ট অফিসে বায়োমেট্রিক এনরোলমেন্ট",
+    "title_en": "Biometric Enrollment at RPO",
+    "description_bn": "নির্ধারিত অ্যাপয়েন্টমেন্ট দিনে প্রিন্টেড আবেদন সারাংশ, মূল NID/জন্ম নিবন্ধন ও ফি রশিদসহ সংশ্লিষ্ট পাসপোর্ট অফিসে উপস্থিত হয়ে ছবি ও আঙুলের ছাপ দিন।",
+    "description_en": "Visit your designated Regional Passport Office on your appointment date with original IDs and payment receipt.",
+    "channel": "in_person"
+  },
+  {
+    "id": "step-pass-4",
+    "service_id": "new-passport",
+    "step_number": 4,
+    "title_bn": "পুলিশ ভেরিফিকেশন ও পাসপোর্ট সংগ্রহ",
+    "title_en": "Verification & Passport Collection",
+    "description_bn": "প্রযোজ্য ক্ষেত্রে পুলিশ ভেরিফিকেশন সম্পন্ন হওয়ার পর স্ট্যাটাস ট্র্যাক করে ডেলিভারি স্লিপ দেখিয়ে পাসপোর্ট সংগ্রহ করুন।",
+    "description_en": "After required verification completes, track status online and collect your e-Passport with the delivery slip.",
+    "channel": "in_person"
+  },
+  {
+    "id": "step-pcc-1",
+    "service_id": "police-clearance",
+    "step_number": 1,
+    "title_bn": "PCC পোর্টালে নিবন্ধন করুন",
+    "title_en": "Register on PCC Portal",
+    "description_bn": "pcc.police.gov.bd পোর্টালে মোবাইল নম্বর ও ইমেইল দিয়ে নতুন অ্যাকাউন্ট তৈরি করুন।",
+    "description_en": "Create an account at pcc.police.gov.bd using a valid mobile number and email.",
+    "channel": "online",
+    "optional_url": "https://pcc.police.gov.bd/"
+  },
+  {
+    "id": "step-pcc-2",
+    "service_id": "police-clearance",
+    "step_number": 2,
+    "title_bn": "আবেদন ও নথিপত্র আপলোড",
+    "title_en": "Fill Application & Upload Scans",
+    "description_bn": "পাসপোর্টের তথ্য, সংশ্লিষ্ট থানা ও ঠিকানা উল্লেখ করে পাসপোর্টের তথ্যপৃষ্ঠা ও NID স্ক্যান কপি আপলোড করুন।",
+    "description_en": "Enter passport details, choose the concerned police station, and upload scanned passport and NID copies.",
+    "channel": "online"
+  },
+  {
+    "id": "step-pcc-3",
+    "service_id": "police-clearance",
+    "step_number": 3,
+    "title_bn": "ট্রেজারি চালান / অনলাইন ফি পরিশোধ",
+    "title_en": "Pay Fee via Treasury Challan",
+    "description_bn": "পোর্টালে উল্লিখিত নির্ধারিত কোডে সরকারি ফি পরিশোধ করে চালানের স্ক্যান কপি সংযুক্ত করুন।",
+    "description_en": "Pay the official fee under the specified code and attach the challan receipt scan.",
+    "channel": "hybrid"
+  },
+  {
+    "id": "step-pcc-4",
+    "service_id": "police-clearance",
+    "step_number": 4,
+    "title_bn": "থানা যাচাই ও সনদ সংগ্রহ",
+    "title_en": "Verification & Certificate Collection",
+    "description_bn": "সংশ্লিষ্ট থানার তদন্ত কর্মকর্তা যাচাই সম্পন্ন করলে SMS/পোর্টালে জানিয়ে দেওয়া হবে; এরপর নির্ধারিত নিয়মে সনদ সংগ্রহ করুন।",
+    "description_en": "Once police verification concludes, receive notification and collect the certificate.",
+    "channel": "in_person"
+  },
+  {
+    "id": "step-tl-1",
+    "service_id": "trade-license",
+    "step_number": 1,
+    "title_bn": "ব্যবসার স্থানীয় কর্তৃপক্ষ নির্ধারণ করুন",
+    "title_en": "Identify Local Authority",
+    "description_bn": "ব্যবসার অবস্থানের ওপর ভিত্তি করে সংশ্লিষ্ট সিটি কর্পোরেশন, পৌরসভা বা ইউনিয়ন পরিষদের অফিস/পোর্টাল নির্ধারণ করুন।",
+    "description_en": "Determine the responsible City Corporation, Pourashava, or Union Parishad based on business location.",
+    "channel": "in_person"
+  },
+  {
+    "id": "step-tl-2",
+    "service_id": "trade-license",
+    "step_number": 2,
+    "title_bn": "আবেদন ফরম ও কাগজপত্র জমা",
+    "title_en": "Submit Application & Documents",
+    "description_bn": "ভাড়ার চুক্তিপত্র/মালিকানার দলিল, NID, ছবি এবং প্রযোজ্য ব্যবসার বিবরণসহ আবেদনপত্র জমা দিন।",
+    "description_en": "Submit the form with rental/ownership deed, NID, photos, and business category details.",
+    "channel": "hybrid"
+  },
+  {
+    "id": "step-land-1",
+    "service_id": "land-mutation",
+    "step_number": 1,
+    "title_bn": "ই-নামজারি পোর্টালে আবেদন",
+    "title_en": "Apply on e-Mutation Portal",
+    "description_bn": "mutation.land.gov.bd পোর্টালে জমির জেলা, উপজেলা, মৌজা, খতিয়ান ও দাগের তথ্য দিয়ে আবেদন পূরণ করুন।",
+    "description_en": "Visit mutation.land.gov.bd and enter district, upazila, mouza, khatian, and plot details.",
+    "channel": "online",
+    "optional_url": "https://mutation.land.gov.bd/"
+  },
+  {
+    "id": "step-land-2",
+    "service_id": "land-mutation",
+    "step_number": 2,
+    "title_bn": "দলিল ও খতিয়ানের স্ক্যান সংযুক্ত করুন",
+    "title_en": "Attach Scanned Deeds",
+    "description_bn": "দলিল, পূর্ববর্তী খতিয়ান, বায়া দলিল এবং প্রযোজ্য ক্ষেত্রে ওয়ারিশ সনদ আপলোড করে সরকারি ফি পরিশোধ করুন।",
+    "description_en": "Upload scanned deeds, historical khatians, and succession certificate if applicable, then pay official fee.",
+    "channel": "online"
+  }
+]

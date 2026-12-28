@@ -1,0 +1,108 @@
+{
+  "generated_at_utc": "2026-12-24T19:38:03.608359Z",
+  "stage": "Stage 2",
+  "isolated_from_production": true,
+  "file_count": 12,
+  "files": [
+    {
+      "path": "research/stage-2/source-materials/land-manuals/land_manual_1.pdf",
+      "filename": "land_manual_1.pdf",
+      "size_bytes": 1944349,
+      "sha256": "fa295bbc8742c26f3df802bd3a666a3504789219600b688060661c2883d1e00e",
+      "magic_preview": "%PDF-1.7",
+      "pdf_meta": {
+        "is_valid_pdf_header": true,
+        "pdf_version": "%PDF-1.7",
+        "Author": "My_soft_10",
+        "Creator": "þÿ\u0000M\u0000i\u0000c\u0000r\u0000o\u0000s\u0000o\u0000f\u0000t\u0000®\u0000 \u0000W\u0000o\u0000r\u0000d\u0000 \u0000L\u0000T\u0000S\u0000C",
+        "CreationDate": "D:20250603105102+06'00'",
+        "ModDate": "D:20250603105102+06'00'"
+      }
+    },
+    {
+      "path": "research/stage-2/source-materials/land-manuals/land_manual_2.pdf",
+      "filename": "land_manual_2.pdf",
+      "size_bytes": 1928169,
+      "sha256": "a431ab2d4d9bd519c506e4b7478b5dab62aafe62fb199497145504f4981fba74",
+      "magic_preview": "%PDF-1.2",
+      "pdf_meta": {
+        "is_valid_pdf_header": true,
+        "pdf_version": "%PDF-1.2"
+      }
+    },
+    {
+      "path": "research/stage-2/source-materials/land-manuals/land_manual_3.pdf",
+      "filename": "land_manual_3.pdf",
+      "size_bytes": 44994,
+      "sha256": "66339211117424b486ea9ca10b37c4efd26bad1965dd5b4a68ae5e1e51888a3c",
+      "magic_preview": "%PDF-1.4",
+      "pdf_meta": {
+        "is_valid_pdf_header": true,
+        "pdf_version": "%PDF-1.4"
+      }
+    },
+    {
+      "path": "research/stage-2/source-materials/open-data/data_gov_bd_dkan_json.txt",
+      "filename": "data_gov_bd_dkan_json.txt",
+      "size_bytes": 474,
+      "sha256": "8bb67e8e1051a1254f86bf3012111b8eef50eef27025e3ff10455828a4aaace4",
+      "magic_preview": "<head>  "
+    },
+    {
+      "path": "research/stage-2/source-materials/open-data/data_gov_bd_package_list.json",
+      "filename": "data_gov_bd_package_list.json",
+      "size_bytes": 193,
+      "sha256": "605d220ac5725f15f111b791402539e96573405018d67230cb540e6211167ee1",
+      "magic_preview": "<head>  "
+    },
+    {
+      "path": "research/stage-2/source-materials/open-data/data_gov_bd_package_list_full.json",
+      "filename": "data_gov_bd_package_list_full.json",
+      "size_bytes": 193,
+      "sha256": "605d220ac5725f15f111b791402539e96573405018d67230cb540e6211167ee1",
+      "magic_preview": "<head>  "
+    },
+    {
+      "path": "research/stage-2/source-materials/open-data/data_gov_bd_sample_search.json",
+      "filename": "data_gov_bd_sample_search.json",
+      "size_bytes": 20039,
+      "sha256": "3d4dd09f8b42665f02cf569ae3c0c30af728c85c620a9f56bb5582a6f2657270",
+      "magic_preview": "<head>  "
+    },
+    {
+      "path": "research/stage-2/source-materials/open-data/data_gov_bd_status.json",
+      "filename": "data_gov_bd_status.json",
+      "size_bytes": 20020,
+      "sha256": "b53c6afbdb7279059399b6dd3f3f6129f0b4ec5e4431551efad872ed59444199",
+      "magic_preview": "<head>  "
+    },
+    {
+      "path": "research/stage-2/source-materials/portals/grs_gov_bd.html",
+      "filename": "grs_gov_bd.html",
+      "size_bytes": 197347,
+      "sha256": "cf990d149afcb578256a31b1dff6a6f98e235d96fa589513e45109511df2477a",
+      "magic_preview": "<!DOCTYP"
+    },
+    {
+      "path": "research/stage-2/source-materials/portals/land_gov_bd.html",
+      "filename": "land_gov_bd.html",
+      "size_bytes": 75769,
+      "sha256": "cf6e95fbceaecedd8a45b7ac7a2410fb119585f5bb8824e3450f4c6eb10b7242",
+      "magic_preview": "<!DOCTYP"
+    },
+    {
+      "path": "research/stage-2/source-materials/portals/pcc_ords_500.html",
+      "filename": "pcc_ords_500.html",
+      "size_bytes": 54329,
+      "sha256": "42d4beba42c5df534b1a2047ee06b5499a60fcb11538151ef9c33d0f0eadaef6",
+      "magic_preview": "<!DOCTYP"
+    },
+    {
+      "path": "research/stage-2/source-materials/portals/pcc_police_gov_bd.html",
+      "filename": "pcc_police_gov_bd.html",
+      "size_bytes": 441,
+      "sha256": "1c322d25f12ba1e3d27666bd08af8c614f55b7df6ea3d7ecf8ec0a46169a6682",
+      "magic_preview": "<!DOCTYP"
+    }
+  ]
+}

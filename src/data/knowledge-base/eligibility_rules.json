@@ -1,0 +1,222 @@
+[
+  {
+    "id": "rule-br-online-required",
+    "service_id": "birth-reg-correction",
+    "code": "BDRIS-R01",
+    "title_bn": "অনলাইন ১৭ ডিজিট নিবন্ধন পূর্বশর্ত",
+    "title_en": "Online 17-digit Record Prerequisite",
+    "condition_expression": "IF service == birth-reg-correction AND is_online == false",
+    "conditions": {
+      "is_online": false
+    },
+    "outcome_bn": "হাতে লেখা বা ১৫/১৬ ডিজিটের নিবন্ধন সরাসরি অনলাইনে সংশোধন করা যায় না। প্রথমে সংশ্লিষ্ট নিবন্ধকের কার্যালয়ের মাধ্যমে ১৭ ডিজিটের অনলাইন BDRIS নিবন্ধন নিশ্চিত করুন।",
+    "outcome_en": "Handwritten records cannot be amended directly online. Contact the issuing registrar office to bring the record into the 17-digit online BDRIS system first.",
+    "applies_to_bn": "হাতে লেখা জন্ম সনদধারী নাগরিক",
+    "applies_to_en": "Citizens holding handwritten birth records",
+    "required_document_ids": [
+      "doc-parent-br-nid",
+      "doc-utility-or-holding"
+    ],
+    "recommended_next_action_bn": "নিবন্ধনটি অনলাইনে যাচাই করে নিন এবং না থাকলে সংশ্লিষ্ট ইউনিয়ন পরিষদ, পৌরসভা বা সিটি কর্পোরেশন অফিসে যোগাযোগ করুন।",
+    "recommended_next_action_en": "Verify online status on BDRIS and visit your local registrar office if not digitized.",
+    "priority": 100,
+    "source_id": "src-bdris"
+  },
+  {
+    "id": "rule-br-name-own",
+    "service_id": "birth-reg-correction",
+    "code": "BDRIS-R02",
+    "title_bn": "নিজের জন্ম নিবন্ধনে নাম সংশোধন নিয়ম",
+    "title_en": "Self Birth Registration Name Correction Rule",
+    "condition_expression": "IF service == birth-reg-correction AND is_own_record == true AND correction_type == name AND is_online == true",
+    "conditions": {
+      "is_own_record": true,
+      "correction_type": "name",
+      "is_online": true
+    },
+    "outcome_bn": "১৭ ডিজিটের অনলাইন রেকর্ড থাকলে bdris.gov.bd/br/correction পোর্টালে নিজের নাম সংশোধনের আবেদন করা যায়। দাবিকৃত নামের সপক্ষে NID, শিক্ষা সনদ (SSC/JSC/PSC) বা পাসপোর্টের মতো নির্ভরযোগ্য প্রমাণপত্র সংযুক্ত করা বাধ্যতামূলক।",
+    "outcome_en": "With a 17-digit online record, apply at bdris.gov.bd/br/correction attaching valid proof matching the requested name (NID, board certificate, or passport).",
+    "applies_to_bn": "নিজের জন্ম নিবন্ধনে নাম সংশোধনকারী নাগরিক",
+    "applies_to_en": "Citizens correcting their own name on birth registration",
+    "required_document_ids": [
+      "doc-br-17digit",
+      "doc-nid-copy",
+      "doc-edu-cert",
+      "doc-parent-br-nid"
+    ],
+    "recommended_next_action_bn": "bdris.gov.bd/br/correction পোর্টালে গিয়ে ১৭ ডিজিট নম্বর ও জন্ম তারিখ দিয়ে তথ্য যাচাই করুন এবং প্রমাণের স্ক্যান কপি প্রস্তুত রেখে অনলাইনে আবেদন করুন।",
+    "recommended_next_action_en": "Visit bdris.gov.bd/br/correction, search your 17-digit record, prepare scanned proofs, and submit the correction application.",
+    "priority": 90,
+    "source_id": "src-bdris-correction"
+  },
+  {
+    "id": "rule-br-name-other",
+    "service_id": "birth-reg-correction",
+    "code": "BDRIS-R03",
+    "title_bn": "সন্তান বা অন্যের জন্ম নিবন্ধনে নাম সংশোধন",
+    "title_en": "Child or Dependent Name Correction Rule",
+    "condition_expression": "IF service == birth-reg-correction AND is_own_record == false AND correction_type == name",
+    "conditions": {
+      "is_own_record": false,
+      "correction_type": "name"
+    },
+    "outcome_bn": "সন্তান বা অপ্রাপ্তবয়স্কের নাম সংশোধনের ক্ষেত্রে পিতা বা মাতা আবেদনকারী হিসেবে আবেদন করবেন। পিতা-মাতার NID/জন্ম নিবন্ধন এবং সন্তানের প্রযোজ্য শিক্ষাগত বা টিকা/হাসপাতাল নথির প্রমাণ সংযুক্ত করতে হবে।",
+    "outcome_en": "For a minor or dependent, a parent submits the request with parental NID/birth records and supporting child documents.",
+    "applies_to_bn": "পিতা-মাতা বা বৈধ অভিভাবক",
+    "applies_to_en": "Parents or legal guardians",
+    "required_document_ids": [
+      "doc-br-17digit",
+      "doc-parent-br-nid",
+      "doc-edu-cert"
+    ],
+    "recommended_next_action_bn": "পিতা-মাতার বৈধ তথ্য ও প্রমাণপত্র প্রস্তুত রেখে সংশ্লিষ্ট নিবন্ধক অফিস বা BDRIS পোর্টালে আবেদন জমা দিন।",
+    "recommended_next_action_en": "Prepare parents’ IDs and supporting records, then submit via BDRIS portal or local registrar office.",
+    "priority": 85,
+    "source_id": "src-bdris-correction"
+  },
+  {
+    "id": "rule-br-dob",
+    "service_id": "birth-reg-correction",
+    "code": "BDRIS-R04",
+    "title_bn": "জন্ম তারিখ বা পিতা-মাতার তথ্য সংশোধন",
+    "title_en": "Date of Birth or Parental Info Correction",
+    "condition_expression": "IF service == birth-reg-correction AND correction_type == dob",
+    "conditions": {
+      "correction_type": "dob"
+    },
+    "outcome_bn": "জন্ম তারিখ সংশোধনের জন্য নির্ভরযোগ্য সরকারি প্রমাণপত্র (যেমন: শিক্ষা বোর্ড সনদ, পাসপোর্ট বা হাসপাতালের জন্ম সনদ) অপরিহার্য এবং কর্তৃপক্ষের যাচাই-বাছাই সাপেক্ষে অনুমোদিত হয়।",
+    "outcome_en": "Date of birth corrections require official documentary proof (e.g., board certificate, passport, or hospital record) and undergo authority verification.",
+    "applies_to_bn": "জন্ম তারিখ সংশোধনকারী নাগরিক",
+    "applies_to_en": "Citizens requesting date of birth correction",
+    "required_document_ids": [
+      "doc-br-17digit",
+      "doc-edu-cert",
+      "doc-parent-br-nid",
+      "doc-affidavit"
+    ],
+    "recommended_next_action_bn": "সবচেয়ে শক্তিশালী সরকারি প্রমাণপত্র (SSC/পাসপোর্ট) সংযুক্ত করে BDRIS পোর্টালে আবেদন করুন এবং প্রিন্টেড কপি সংশ্লিষ্ট অফিসে জমা দিন।",
+    "recommended_next_action_en": "Attach your strongest official proof (SSC/Passport), apply online on BDRIS, and submit the printed copy to the registrar office.",
+    "priority": 80,
+    "source_id": "src-bdris-correction"
+  },
+  {
+    "id": "rule-nid-minor",
+    "service_id": "nid-correction",
+    "code": "NID-R01",
+    "title_bn": "বানান বা সাধারণ তথ্য সংশোধন",
+    "title_en": "Minor Spelling or General Info Correction",
+    "condition_expression": "IF service == nid-correction AND correction_scope == spelling",
+    "conditions": {
+      "correction_scope": "spelling"
+    },
+    "outcome_bn": "নাম বা পিতা-মাতার নামের ছোট বানান ভুল সংশোধনের জন্য বাংলাদেশ নির্বাচন কমিশনের অনলাইন পোর্টালে (services.nidw.gov.bd) প্রমাণের স্ক্যান কপিসহ আবেদন করা যায়।",
+    "outcome_en": "Minor spelling fixes can be submitted online at services.nidw.gov.bd with scanned supporting evidence.",
+    "applies_to_bn": "বৈধ জাতীয় পরিচয়পত্রধারী নাগরিক",
+    "applies_to_en": "Valid NID cardholders",
+    "required_document_ids": [
+      "doc-nid-copy",
+      "doc-edu-cert",
+      "doc-br-17digit"
+    ],
+    "recommended_next_action_bn": "services.nidw.gov.bd পোর্টালে রেজিস্ট্রেশন বা লগইন করে সংশোধনের আবেদন পূরণ করুন এবং প্রযোজ্য ফি ও প্রমাণপত্র আপলোড করুন।",
+    "recommended_next_action_en": "Log into services.nidw.gov.bd, submit the correction request with supporting scans, and pay applicable fees.",
+    "priority": 90,
+    "source_id": "src-nidw"
+  },
+  {
+    "id": "rule-nid-major",
+    "service_id": "nid-correction",
+    "code": "NID-R02",
+    "title_bn": "জন্ম তারিখ বা মৌলিক তথ্য পরিবর্তন",
+    "title_en": "Date of Birth or Major Identity Change",
+    "condition_expression": "IF service == nid-correction AND correction_scope == major",
+    "conditions": {
+      "correction_scope": "major"
+    },
+    "outcome_bn": "সম্পূর্ণ নাম পরিবর্তন বা জন্ম তারিখ পরিবর্তনের ক্ষেত্রে নির্বাচন কমিশনের নির্ধারিত ক্যাটাগরি অনুযায়ী অতিরিক্ত যাচাই, শুনানি বা অতিরিক্ত প্রমাণপত্র (বোর্ড সনদ, পাসপোর্ট, হলফনামা) প্রয়োজন হতে পারে।",
+    "outcome_en": "Major changes such as full name or DOB require higher-level verification, board certificates, passport, or affidavit as instructed by the Election Commission.",
+    "applies_to_bn": "মৌলিক তথ্য পরিবর্তনকারী NID ধারী",
+    "applies_to_en": "NID holders requesting fundamental edits",
+    "required_document_ids": [
+      "doc-nid-copy",
+      "doc-edu-cert",
+      "doc-br-17digit",
+      "doc-affidavit"
+    ],
+    "recommended_next_action_bn": "সঠিক প্রমাণপত্রসহ অনলাইনে আবেদন করুন এবং প্রয়োজন হলে ১০৫ হেল্পলাইন বা উপজেলা নির্বাচন অফিসে যোগাযোগ করুন।",
+    "recommended_next_action_en": "Submit online with complete evidence and contact Helpline 105 or your Upazila Election Office for category guidance.",
+    "priority": 85,
+    "source_id": "src-nidw"
+  },
+  {
+    "id": "rule-pass-adult",
+    "service_id": "new-passport",
+    "code": "DIP-R01",
+    "title_bn": "প্রাপ্তবয়স্ক (১৮+) নতুন ই-পাসপোর্ট আবেদন",
+    "title_en": "Adult (18+) New e-Passport Application",
+    "condition_expression": "IF service == new-passport AND age_group == adult",
+    "conditions": {
+      "age_group": "adult"
+    },
+    "outcome_bn": "১৮ বছর বা তদূর্ধ্ব বাংলাদেশি নাগরিকদের জন্য জাতীয় পরিচয়পত্র (NID) বাধ্যতামূলক (২০ বছরের নিচে কিছু ক্ষেত্রে অনলাইন জন্ম নিবন্ধন প্রযোজ্য হতে পারে—পোর্টালে যাচাই করুন)।",
+    "outcome_en": "Applicants aged 18+ must provide a valid National ID (NID) as primary identity verification on the e-Passport portal.",
+    "applies_to_bn": "১৮ বছর বা তার বেশি বয়সী নাগরিক",
+    "applies_to_en": "Citizens aged 18 or older",
+    "required_document_ids": [
+      "doc-nid-copy",
+      "doc-epassport-summary",
+      "doc-challan"
+    ],
+    "recommended_next_action_bn": "epassport.gov.bd পোর্টালে অ্যাকাউন্ট খুলে অনলাইন আবেদন পূরণ করুন, ফি পরিশোধ করে আঞ্চলিক পাসপোর্ট অফিসে বায়োমেট্রিকের অ্যাপয়েন্টমেন্ট নিন।",
+    "recommended_next_action_en": "Register at epassport.gov.bd, complete the online application, pay the fee, and attend biometric enrollment at your RPO.",
+    "priority": 95,
+    "source_id": "src-epassport"
+  },
+  {
+    "id": "rule-pass-minor",
+    "service_id": "new-passport",
+    "code": "DIP-R02",
+    "title_bn": "অপ্রাপ্তবয়স্ক (১৮ বছরের কম) ই-পাসপোর্ট আবেদন",
+    "title_en": "Minor (Under 18) e-Passport Application",
+    "condition_expression": "IF service == new-passport AND age_group == minor",
+    "conditions": {
+      "age_group": "minor"
+    },
+    "outcome_bn": "১৮ বছরের কম বয়সীদের ক্ষেত্রে ইংরেজিতে অনলাইন জন্ম নিবন্ধন সনদ এবং পিতা-মাতার জাতীয় পরিচয়পত্রের কপি আবশ্যক।",
+    "outcome_en": "Applicants under 18 require an English-version online birth registration certificate and parents’ NID copies.",
+    "applies_to_bn": "১৮ বছরের কম বয়সী নাগরিক",
+    "applies_to_en": "Citizens under 18 years old",
+    "required_document_ids": [
+      "doc-birth-cert-minor",
+      "doc-parent-br-nid",
+      "doc-epassport-summary",
+      "doc-challan"
+    ],
+    "recommended_next_action_bn": "সন্তানের অনলাইন জন্ম নিবন্ধন সনদ ও পিতা-মাতার NID প্রস্তুত রেখে epassport.gov.bd পোর্টালে আবেদন করুন।",
+    "recommended_next_action_en": "Prepare the online birth certificate and parental NIDs, then apply at epassport.gov.bd.",
+    "priority": 90,
+    "source_id": "src-epassport"
+  },
+  {
+    "id": "rule-pcc-standard",
+    "service_id": "police-clearance",
+    "code": "PCC-R01",
+    "title_bn": "পুলিশ ক্লিয়ারেন্স সার্টিফিকেট মূল শর্ত",
+    "title_en": "Police Clearance Certificate Basic Rule",
+    "condition_expression": "IF service == police-clearance",
+    "conditions": {},
+    "outcome_bn": "আবেদনকারীর কমপক্ষে ৩ মাস মেয়াদসম্পন্ন বৈধ বাংলাদেশি পাসপোর্ট থাকতে হবে এবং বর্তমান/স্থায়ী ঠিকানা পাসপোর্টে উল্লিখিত সংশ্লিষ্ট থানার আওতায় পড়তে হবে।",
+    "outcome_en": "Applicant must hold a valid Bangladeshi passport with sufficient validity and apply under the police station jurisdiction matching the passport address.",
+    "applies_to_bn": "বিদেশ গমনেচ্ছু বা প্রবাসী বাংলাদেশি নাগরিক",
+    "applies_to_en": "Bangladeshi citizens requiring character verification abroad",
+    "required_document_ids": [
+      "doc-passport-valid",
+      "doc-nid-copy",
+      "doc-challan"
+    ],
+    "recommended_next_action_bn": "pcc.police.gov.bd পোর্টালে নিবন্ধন করে পাসপোর্টের স্ক্যান কপি ও সরকারি ফি পরিশোধের চালান আপলোড করে আবেদন জমা দিন।",
+    "recommended_next_action_en": "Register at pcc.police.gov.bd, upload passport scan and fee challan, and submit online.",
+    "priority": 90,
+    "source_id": "src-pcc"
+  }
+]

@@ -1,0 +1,54 @@
+[
+  {
+    "id": "faq-platform-1",
+    "service_id": "platform",
+    "question_bn": "CivicGuide BD কি কোনো সরকারি ওয়েবসাইট?",
+    "question_en": "Is CivicGuide BD an official government website?",
+    "answer_bn": "না। CivicGuide BD একটি নাগরিক সহায়ক জ্ঞানকোষ ও AI ন্যাভিগেশন প্ল্যাটফর্ম। এটি শুধুমাত্র যাচাইকৃত সরকারি পোর্টাল (.gov.bd) থেকে তথ্য সংগ্রহ ও কাঠামোবদ্ধ করে উপস্থাপন করে। চূড়ান্ত আবেদন সবসময় সংশ্লিষ্ট সরকারি ওয়েবসাইটে করতে হবে।",
+    "answer_en": "No. CivicGuide BD is a citizen navigation platform built on a structured knowledge base citing official .gov.bd sources. Always submit applications directly on the official government portals."
+  },
+  {
+    "id": "faq-platform-2",
+    "service_id": "platform",
+    "question_bn": "যদি কোনো সেবার ফি বা সময় নিশ্চিত না থাকে, তখন কী দেখানো হয়?",
+    "question_en": "What happens if a fee or processing time is unverified?",
+    "answer_bn": "CivicGuide BD কখনো অনুমাননির্ভর তথ্য তৈরি করে না। কোনো ফি, সময় বা নিয়ম যাচাই না হলে তা স্পষ্টভাবে \"যাচাই সাপেক্ষ\" বা \"এই তথ্যটি যাচাই করা যায়নি\" হিসেবে দেখানো হয়।",
+    "answer_en": "CivicGuide BD never invents fees or timelines. Unverified details are explicitly labeled as pending verification or unverified."
+  },
+  {
+    "id": "faq-br-1",
+    "service_id": "birth-reg-correction",
+    "question_bn": "হাতে লেখা পুরোনো জন্ম নিবন্ধন কি সরাসরি অনলাইনে সংশোধন করা যায়?",
+    "question_en": "Can handwritten birth certificates be corrected directly online?",
+    "answer_bn": "না। প্রথমে ১৭ ডিজিটের অনলাইন BDRIS রেকর্ডে নিবন্ধনটি সংযুক্ত করতে হবে। এজন্য সংশ্লিষ্ট ইউনিয়ন পরিষদ, পৌরসভা বা সিটি কর্পোরেশন অফিসে যোগাযোগ করুন।",
+    "answer_en": "No. You must first bring the record into the 17-digit online BDRIS system through your local registrar office.",
+    "source_id": "src-bdris"
+  },
+  {
+    "id": "faq-nid-1",
+    "service_id": "nid-correction",
+    "question_bn": "NID সংক্রান্ত যেকোনো প্রশ্নে সরাসরি কোথায় কল করা যায়?",
+    "question_en": "Where can I call directly for official NID support?",
+    "answer_bn": "বাংলাদেশ নির্বাচন কমিশনের অফিসিয়াল NID হেল্পলাইন নম্বর ১০৫ (দেশ থেকে)। এছাড়া services.nidw.gov.bd পোর্টালে অনলাইন সেবা পাওয়া যায়।",
+    "answer_en": "Call the official Bangladesh Election Commission helpline at 105 or visit services.nidw.gov.bd.",
+    "source_id": "src-nidw"
+  },
+  {
+    "id": "faq-pass-1",
+    "service_id": "new-passport",
+    "question_bn": "নতুন ই-পাসপোর্টের জন্য কি দালাল বা মধ্যস্থতাকারীর প্রয়োজন আছে?",
+    "question_en": "Is an agent required for a new e-Passport application?",
+    "answer_bn": "না। নাগরিকরা সরাসরি epassport.gov.bd পোর্টালে নিজেই আবেদন করে নির্ধারিত ফি পরিশোধ ও বায়োমেট্রিক সম্পন্ন করতে পারেন।",
+    "answer_en": "No. Citizens can apply directly at epassport.gov.bd, pay official fees, and complete biometrics at the designated office.",
+    "source_id": "src-epassport"
+  },
+  {
+    "id": "faq-pcc-1",
+    "service_id": "police-clearance",
+    "question_bn": "পাসপোর্ট ছাড়া কি পুলিশ ক্লিয়ারেন্স সার্টিফিকেটের আবেদন করা যায়?",
+    "question_en": "Can I apply for Police Clearance without a valid passport?",
+    "answer_bn": "অনলাইন PCC পোর্টালে আবেদনের জন্য বৈধ বাংলাদেশি পাসপোর্ট আবশ্যক।",
+    "answer_en": "A valid Bangladeshi passport is mandatory to apply through the online PCC portal.",
+    "source_id": "src-pcc"
+  }
+]
